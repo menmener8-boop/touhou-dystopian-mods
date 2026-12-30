@@ -1,0 +1,13 @@
+REMILIA SCARLET - WHAT IS WHERE
+
+animations   how she moves. To replace some with Blender: HOW TO REPLACE ANIMATIONS.txt in there
+sounds       her sound effects. To replace some: HOW TO ADD SOUNDS.txt in there
+voices       empty places for a voice. How to fill them: voices.ini in there explains itself
+textures     the pictures that her effects are drawn with
+icons        the pictures of her talents
+
+In "animations" and "sounds" the folder "original" holds what the mod brings along. Your own files go next to it and are used instead.
+Take them away again, and the original is back.
+
+Pictures and icons can be replaced as well: same name, PNG, about the same size. White on transparent stays white on transparent,
+because the game gives it its colour. Keep a copy of the original here, for there is no second one.

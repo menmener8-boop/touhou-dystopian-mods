@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ReimuHakurei</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- Build against the game's own .NET libraries, not the ones on this computer -->
+    <NoStdLib>true</NoStdLib>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Touhou Dystopian</GameDir>
+    <Managed>$(GameDir)\Touhou Dystopian_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Every library the game ships, so none is missed -->
+    <Reference Include="$(Managed)\*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CheckGameDir" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(Managed)\Assembly-CSharp.dll')" Text="Game not found at $(GameDir). Add -p:GameDir=&quot;your game folder&quot;" />
+  </Target>
+</Project>

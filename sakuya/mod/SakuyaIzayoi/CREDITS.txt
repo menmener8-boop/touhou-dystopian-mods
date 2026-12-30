@@ -1,0 +1,8 @@
+MUSIC
+
+No background music is included. Without it the mod uses music the game already has.
+
+CHARACTER
+
+Sakuya Izayoi and Touhou Project: ZUN, Team Shanghai Alice. This is an unofficial fan work.
+Her model is not part of this mod. She borrows it from the game while it is running.

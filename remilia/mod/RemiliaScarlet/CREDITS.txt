@@ -1,0 +1,9 @@
+MUSIC
+
+No background music is included. Without it the mod uses music the game already has.
+
+CHARACTER
+
+Remilia Scarlet and Touhou Project: ZUN, Team Shanghai Alice. This is an unofficial fan work.
+Her model is not part of this mod. She wears the model the game has for its own Remilia. Any VRM model can take its place at the mirror in the
+lobby, and belongs to whoever made it.
